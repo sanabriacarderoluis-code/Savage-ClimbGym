@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savage ClimbGym</title>
+  <meta name="description" content="Savage ClimbGym: rocódromo indoor, gimnasio completo, nutricionista, cafetería y tienda de montaña. Traemos el medio natural a un espacio indoor." />
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --card:#020617;        /* slate-950 */
+      --ink:#e5e7eb;         /* gray-200 */
+      --muted:#94a3b8;       /* slate-400 */
+      --brand:#22c55e;       /* green-500 */
+      --accent:#84cc16;      /* lime-500 */
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Arial,sans-serif;background:linear-gradient(180deg,#020617, #0f172a);color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:10;background:rgba(2,6,23,.7);backdrop-filter:blur(8px);border-bottom:1px solid rgba(148,163,184,.15)}
+    .nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.4px}
+    .logo{width:36px;height:36px;border-radius:10px;background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));display:grid;place-items:center;color:#052e16}
+    .nav a{margin-left:16px;color:var(--muted)}
+    .nav a:hover{color:var(--ink)}
+
+    /* Hero */
+    .hero{max-width:1200px;margin:40px auto 10px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;padding:0 18px}
+    .hero h1{font-size:clamp(32px,5vw,56px);line-height:1.05;margin:0}
+    .hero p{color:var(--muted);font-size:18px}
+    .cta{display:flex;gap:12px;margin-top:18px}
+    .btn{padding:12px 18px;border-radius:14px;border:1px solid rgba(148,163,184,.2);background:linear-gradient(180deg,#022c22,#064e3b);color:#ecfeff;font-weight:700}
+    .btn.secondary{background:transparent;color:var(--ink)}
+
+    .hero-card{background:linear-gradient(180deg,rgba(34,197,94,.15),rgba(2,6,23,.8));border:1px solid rgba(148,163,184,.15);border-radius:22px;padding:18px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .stat{background:rgba(2,6,23,.6);border-radius:16px;padding:14px;text-align:center}
+    .stat b{font-size:22px}
+
+    /* Sections */
+    section{max-width:1200px;margin:40px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,rgba(2,6,23,.9),rgba(2,6,23,.6));border:1px solid rgba(148,163,184,.15);border-radius:22px;padding:18px}
+    .card h3{margin-top:8px}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(34,197,94,.15);color:#bbf7d0;border:1px solid rgba(34,197,94,.35);font-size:12px}
+
+    /* Services */
+    .services{grid-template-columns:repeat(5,1fr)}
+
+    /* Footer */
+    footer{border-top:1px solid rgba(148,163,184,.15);color:var(--muted)}
+    .foot{max-width:1200px;margin:auto;padding:26px 18px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid, .services{grid-template-columns:1fr 1fr}
+      .foot{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      .grid, .services{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand"><div class="logo">SC</div> Savage ClimbGym</div>
+      <div>
+        <a href="#concepto">Concepto</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="tag">Naturaleza indoor</span>
+        <h1>Traemos el medio natural<br/>a un espacio indoor</h1>
+        <p>Savage ClimbGym es un centro integral con <b>rocódromo</b>, <b>gimnasio completo</b>, <b>nutricionista</b>, <b>cafetería</b> y <b>tienda de montaña</b>. Entrena, aprende y vive la montaña sin salir de la ciudad.</p>
+        <div class="cta">
+          <a class="btn" href="#contacto">Prueba gratuita</a>
+          <a class="btn secondary" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <b>¿Por qué Savage?</b>
+        <p class="muted">Diseño biofílico, materiales naturales y programas de entrenamiento inspirados en la roca real.</p>
+        <div class="stats">
+          <div class="stat"><b>1200m²</b><br/><small>Indoor</small></div>
+          <div class="stat"><b>200+</b><br/><small>Vías</small></div>
+          <div class="stat"><b>360°</b><br/><small>Bienestar</small></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="concepto">
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Rocódromo</span>
+          <h3>Escalada para todos</h3>
+          <p>Bloque, cuerda, autoaseguradores y zonas técnicas con rutas renovadas semanalmente.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Gimnasio</span>
+          <h3>Fuerza y movilidad</h3>
+          <p>Zona de fuerza, campus, movilidad y cardio para un entrenamiento completo.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Bienestar</span>
+          <h3>Nutrición deportiva</h3>
+          <p>Planes personalizados para escalar mejor y recuperarte más rápido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="grid services">
+        <div class="card"><h3>Rocódromo</h3><p>Bloque y cuerda con niveles progresivos.</p></div>
+        <div class="card"><h3>Gimnasio</h3><p>Entrenamiento funcional y específico.</p></div>
+        <div class="card"><h3>Nutricionista</h3><p>Consultas y seguimiento.</p></div>
+        <div class="card"><h3>Cafetería</h3><p>Comida saludable y café de especialidad.</p></div>
+        <div class="card"><h3>Tienda</h3><p>Material y ropa de montaña.</p></div>
+      </div>
+    </section>
+
+    <section id="instalaciones">
+      <div class="grid">
+        <div class="card"><h3>Diseño natural</h3><p>Madera, piedra y vegetación para una experiencia inmersiva.</p></div>
+        <div class="card"><h3>Clases y cursos</h3><p>Iniciación, técnica avanzada y seguridad.</p></div>
+        <div class="card"><h3>Eventos</h3><p>Competiciones, charlas y comunidad.</p></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="card">
+        <h2>Contacto</h2>
+        <p>📍 Ciudad · ⏰ 7:00–23:00 · ✉️ info@savageclimbgym.com</p>
+        <form onsubmit="event.preventDefault();alert('¡Gracias! Te contactaremos pronto.');">
+          <input required placeholder="Nombre" style="width:100%;padding:12px;border-radius:12px;border:1px solid #334155;background:#020617;color:#e5e7eb;margin-bottom:10px" />
+          <input required placeholder="Email" type="email" style="width:100%;padding:12px;border-radius:12px;border:1px solid #334155;background:#020617;color:#e5e7eb;margin-bottom:10px" />
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <b>Savage ClimbGym</b>
+        <p>Escalada • Fitness • Bienestar • Montaña</p>
+      </div>
+      <div>
+        <b>Redes</b>
+        <p>Instagram · YouTube · TikTok</p>
+      </div>
+      <div>
+        <b>Legal</b>
+        <p>Aviso legal · Privacidad</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
